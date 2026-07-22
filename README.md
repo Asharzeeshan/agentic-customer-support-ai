@@ -1,6 +1,6 @@
 # Agentic Customer Support AI — Multi-Agent Intelligent System
 
-A multi-agent AI system that automates customer support triage: classifies intent, analyses sentiment, retrieves the best-matching FAQ answer, and decides whether to auto-resolve a query or escalate it to a human agent. Built for the Intelligent Systems (CN-7050) coursework, MSc Artificial Intelligence, University of East London.
+A multi-agent AI system that automates customer support triage: classifies intent, analyses sentiment, retrieves the best-matching FAQ answer, and decides whether to auto-resolve a query or escalate it to a human agent. Built for the Intelligent Systems coursework, MSc Artificial Intelligence, University of East London.
 
 ## Overview
 Large organisations receive high volumes of repetitive customer support queries (login issues, refunds, delayed orders). This project explores an **agentic, multi-agent pipeline** — rather than one black-box model — where each agent handles a distinct task and can be inspected, debugged, or improved independently. The system is trained and evaluated on a sample of the Kaggle "Customer Support on Twitter" dataset, and exposed through an interactive Gradio interface.
